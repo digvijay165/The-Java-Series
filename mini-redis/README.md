@@ -1,6 +1,6 @@
 # mini-redis
 
-[![Build](https://github.com/digvijay165/the-java-series/actions/workflows/mini-redis.yml/badge.svg)](https://github.com/digvijay165/the-java-series/actions/workflows/mini-redis.yml)
+[![Build](https://github.com/digvijay165/The-Java-Series/actions/workflows/mini-redis.yml/badge.svg)](https://github.com/digvijay165/The-Java-Series/actions/workflows/mini-redis.yml)
 ![Java 21](https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-0-brightgreen)
 ![Tests](https://img.shields.io/badge/tests-68%20passing-brightgreen)

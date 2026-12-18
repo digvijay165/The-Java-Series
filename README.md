@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/digvijay165/the-java-series/actions/workflows/mini-redis.yml"><img src="https://github.com/digvijay165/the-java-series/actions/workflows/mini-redis.yml/badge.svg" alt="mini-redis build"></a>
+  <a href="https://github.com/digvijay165/The-Java-Series/actions/workflows/mini-redis.yml"><img src="https://github.com/digvijay165/The-Java-Series/actions/workflows/mini-redis.yml/badge.svg" alt="mini-redis build"></a>
   <img src="https://img.shields.io/badge/Java-21-E76F00?logo=openjdk&logoColor=white" alt="Java 21">
   <img src="https://img.shields.io/badge/frameworks-none-5382A1" alt="No frameworks">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
@@ -73,8 +73,8 @@ OK
 Each project is its own Maven build. You need Java 21 or newer and Maven.
 
 ```bash
-git clone https://github.com/digvijay165/the-java-series.git
-cd the-java-series/mini-redis
+git clone https://github.com/digvijay165/The-Java-Series.git
+cd The-Java-Series/mini-redis
 mvn verify
 java -jar target/mini-redis.jar
 ```
@@ -86,7 +86,7 @@ Each project's README explains how it works, what it supports and how it was tes
 | | Series | What's inside |
 |---|---|---|
 | 🐍 | [The Python Series](https://github.com/digvijay165/The-Python-Series) | Nine projects: basics, Tkinter, PostgreSQL, Flask, Django REST, scraping, OpenCV, Selenium, sockets |
-| ⚙️ | [The C++ Series](https://github.com/digvijay165/the-cpp-series) | 24 programs from ten assignments: loops to classes, files and the STL |
+| ⚙️ | [The C++ Series](https://github.com/digvijay165/The-CPP-Series) | 24 programs from ten assignments: loops to classes, files and the STL |
 | ☕ | **The Java Series** | You are here |
 
 ---
